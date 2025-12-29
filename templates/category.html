@@ -1,0 +1,38 @@
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Canvas</title>
+</head> -->
+<body>
+{% extends 'home.html' %}
+{% block content %}
+{% if category%}
+<h2 style="text-align: center;text-decoration:underline;font-style:italic;color:orangered">Category - {{category_name}}</h2>
+  <div style="margin: 20px;">
+    {% for i in category%}
+        <div class="col-md-8 blog-main">
+      
+        <div class="blog-post">
+          <h3>{{i.title}}</h3>
+          <p class="blog-post-meta">{{i.updated_at}} by <a href="#">{{i.author}}</a></p>
+
+          <p>{{i.shot_description}}</p>
+         
+          <p>{{i.detail_description | truncatewords:20}}</p>
+         
+          
+        </div>
+        </div>
+    {% endfor %}
+  </div>
+{% else %}
+<h2 style="text-align: center;text-decoration:underline;font-style:italic;color:orangered">Category - {{category_name}}</h2>
+<h2>NO articles are available</h2>
+{% endif %}
+{% endblock %}
+    
+</body>
+</html>

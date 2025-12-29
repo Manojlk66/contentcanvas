@@ -1,0 +1,22 @@
+{% extends 'home.html' %}
+{% block content %}
+<div class="***">
+    <div class="***">
+        <div class="***">
+            <article>
+                <header class="***">
+                    <h1 class="***">{{singleArticle.title}}</h1>
+                    <div class="***">Posted on {{singleArticle.updated_at}} by {{singleArticle.author}}</div>
+                    <a href="#!" class="***">{{singleArticle.category}}</a>
+                </header>
+                <figure class="***">
+                    <img src="{{singleArticle.image.url}}" alt="..." class="***">
+                </figure>
+                <section class="***">
+                    <p class="***">{{singleArticle.detail_description}}</p>
+                </section>
+            </article>
+        </div>
+    </div>
+</div>
+{% endblock content %}
